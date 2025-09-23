@@ -1,12 +1,10 @@
-import { Document } from "@contentful/rich-text-types";
-import { documentToReactComponents } from "@contentful/rich-text-react-renderer";
-import { BLOCKS } from "@contentful/rich-text-types";
+import {
+  documentToReactComponents,
+  RenderNode,
+} from "@contentful/rich-text-react-renderer";
+import { BLOCKS, Document } from "@contentful/rich-text-types";
 import Image from "next/image";
 import Link from "next/link";
-
-interface BlogPageProps {
-  params: { slug: string };
-}
 
 interface BlogPost {
   sys: { id: string };
@@ -18,13 +16,20 @@ interface BlogPost {
   };
 }
 
-const options = {
+const options: { renderNode: RenderNode } = {
   renderNode: {
-    [BLOCKS.EMBEDDED_ASSET]: (node: any) => {
-      const { file, title, description } = node.data.target.fields;
-      const url = file.url.startsWith("http") ? file.url : `https:${file.url}`;
+    [BLOCKS.EMBEDDED_ASSET]: (node) => {
+      // runtime check
+      const fields = node?.data?.target?.fields;
+      if (!fields) return null;
+
+      const { file, title, description } = fields;
+      const url = file?.url?.startsWith("http")
+        ? file.url
+        : `https:${file.url}`;
+
       return (
-        <img
+        <Image
           src={url}
           alt={description || title || ""}
           style={{ maxWidth: "100%" }}
