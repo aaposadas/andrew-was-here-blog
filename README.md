@@ -1,16 +1,18 @@
-# 🌟 My Personal Blog & Portfolio
+# Andrew Was Here | Personal Blog
 
-A personal blog built with **Next.js 13**, **Tailwind CSS**, and **Contentful CMS**.
+A personal blog built with **Next.js 15**, **Tailwind CSS**, and **Contentful CMS**.
 This project showcases blog posts, server-side rendering, dark/light theme toggling, and interactive **Lottie animations** in the footer.
 
-[![Next.js](https://img.shields.io/badge/Next.js-13-black?style=flat-square&logo=next.js)](https://nextjs.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.3-blue?style=flat-square&logo=tailwind-css)](https://tailwindcss.com/)
-[![Contentful](https://img.shields.io/badge/Contentful-202933?style=flat-square&logo=contentful&logoColor=white)](https://www.contentful.com/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-4.9-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=next.js)](https://nextjs.org/)
+[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-4-blue?style=flat-square&logo=tailwind-css)](https://tailwindcss.com/)
+[![Contentful](https://img.shields.io/badge/Contentful-CMS-202933?style=flat-square&logo=contentful&logoColor=white)](https://www.contentful.com/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.9-blue?style=flat-square&logo=typescript)](https://www.typescriptlang.org/)
 
 ---
 
 ## 🚀 Demo
+
+[View the live blog](https://andrew-was-here-blog.vercel.app/) · [Andrew's professional portfolio](https://andrew-posadas.dev)
 
 ---
 
@@ -29,7 +31,7 @@ This project showcases blog posts, server-side rendering, dark/light theme toggl
 
 | Technology     | Purpose                                             |
 | -------------- | --------------------------------------------------- |
-| Next.js 13     | React framework with App Router & server components |
+| Next.js 15     | React framework with App Router & server components |
 | Tailwind CSS   | Utility-first CSS for responsive design             |
 | Contentful CMS | Headless CMS for blog content                       |
 | Lottie         | Animated footer graphics                            |
@@ -42,8 +44,8 @@ This project showcases blog posts, server-side rendering, dark/light theme toggl
 1. **Clone the repository**
 
 ```bash
-git clone https://github.com/yourusername/yourrepo.git
-cd yourrepo
+git clone https://github.com/aaposadas/andrew-was-here-blog.git
+cd andrew-was-here-blog
 ```
 
 2. **Install dependencies**
@@ -106,3 +108,7 @@ public/             # Static assets (images)
 - loading animation/splash screen
 
 ---
+
+## Author
+
+Andrew Posadas · [GitHub](https://github.com/aaposadas) · [Portfolio](https://andrew-posadas.dev)
